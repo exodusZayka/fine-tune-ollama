@@ -1,0 +1,19 @@
+[project]
+name = "fine-tune-ollama"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "exodus",email = "artemdembovskij@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.14,<3.15"
+dependencies = [
+    "jax (>=0.10.1,<0.11.0)",
+    "unsloth (>=2026.5.8,<2027.0.0)",
+    "torch (==2.10.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
